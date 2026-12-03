@@ -1,2 +1,9 @@
 # IO3
-### gówno edycja v2
+### Autorzy
+Rafał Tomczyk - Lider
+
+Mateusz Szadkowski
+
+Michał Siuchta
+
+Tomasz Skitek
